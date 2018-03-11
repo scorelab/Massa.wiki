@@ -40,4 +40,4 @@ Assume that there are 3 members in the group. `Alice`, `Bob`, and `Cartman`.
     * `Spub` - Secret Public Key
 1. Encode the key-pair to a QR Code.
 1. Others will scan the QR Code and get the key pair.
-
+1. http://blog.qr4.nl/page/QR-Code-Data-Capacity.aspx
