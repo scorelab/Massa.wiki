@@ -1,0 +1,35 @@
+# Massa Specification
+
+This document depicts how each part of Massa communication works.
+
+## Creating an account
+1. Simply login using GitHub account.
+
+## Creating a new download
+1. Create a new repository on GitHub.
+1. Repo name `__Massa_Dwnld_{ddMMyyyyHHMMSS}_{UUID:4}`
+    * Example repository name `__Massa_Dwnld_11032018073750_f64f`
+    * UUID4 is used and first 4 characters are extracted from base16 representation. 
+    * Time should be calculated to `UTC+0`
+1. TBD: Private, Public repos, etc.
+
+## Adding a user to group
+1. Once a new download is created, main user can add others users to the group.
+1. Github username will be used.
+
+## Creating a group secret
+Assume that there are 3 members in the group. `Alice`, `Bob`, and `Cartman`.
+1. Everyone should be connected to same local network (or VPN).
+1. In this scenario `Alice` is the one to create a group.
+1. Alice generates a key pair `Gs=(Spr,Spub)`
+    * `Gs`   - Group Secret
+    * `Spr`  - Secret Private Key
+    * `Spub` - Secret Public Key
+1. Everyone will create their own key pair.
+    * `kAlice` (`kAlice != Gs`)
+    * `kBob`
+    * `kCartman`
+1. `Gs` will be shared using the `ECDH`
+1. After ECDH is performed a symmetric key (`Sk`) is created.
+1. `Sk` is used to encrypt and send the `Gs` to others.
+
