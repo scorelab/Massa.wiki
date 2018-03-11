@@ -26,6 +26,7 @@ Assume that there are 3 members in the group. `Alice`, `Bob`, and `Cartman`.
     * `kAlice` (`kAlice != Gs`)
     * `kBob`
     * `kCartman`
+1. `ECDH` curve should be selected.
 1. `Gs` will be shared using the `ECDH`
 1. After ECDH is performed a symmetric key (`Sk`) is created.
 1. `Sk` is used to encrypt and send the `Gs` to others.
