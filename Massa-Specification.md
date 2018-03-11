@@ -1,5 +1,3 @@
-# Massa Specification
-
 This document depicts how each part of Massa communication works.
 
 ## Creating an account
