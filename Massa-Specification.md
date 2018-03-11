@@ -9,7 +9,7 @@ This document depicts how each part of Massa communication works.
     * Example repository name `__Massa_Dwnld_11032018073750_f64f`
     * UUID4 is used and first 4 characters are extracted from base16 representation. 
     * Time should be calculated to `UTC+0`
-1. TBD: Private, Public repos, etc.
+1. **TBD**: Private, Public repos, etc.
 
 ## Adding a user to group
 1. Once a new download is created, main user can add others users to the group.
@@ -30,6 +30,7 @@ Assume that there are 3 members in the group. `Alice`, `Bob`, and `Cartman`.
 1. `Gs` will be shared using the `ECDH`
 1. After ECDH is performed a symmetric key (`Sk`) is created.
 1. `Sk` is used to encrypt and send the `Gs` to others.
+1. **TBD**: How safe is this ?
 
 ## Creating a group secret - Same physical location
 Assume that there are 3 members in the group. `Alice`, `Bob`, and `Cartman`.
@@ -41,4 +42,4 @@ Assume that there are 3 members in the group. `Alice`, `Bob`, and `Cartman`.
 1. Encode the key-pair to a QR Code.
 1. Others will scan the QR Code and get the key pair.
 1. http://blog.qr4.nl/page/QR-Code-Data-Capacity.aspx
-1. TBD: QR Code version, Size, Error recovery.
+1. **TBD**: QR Code version, Size, Error recovery.
