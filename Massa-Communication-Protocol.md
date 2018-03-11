@@ -9,6 +9,7 @@ This document depicts how each part of Massa communication works.
     * Example repository name `__Massa_Dwnld_11032018073750_f64f`
     * UUID4 is used and first 4 characters are extracted from base16 representation. 
     * Time should be calculated to `UTC+0`
+    * This repository will be hereby known as `Repo`
 1. **TBD**: Private, Public repos, etc.
 
 ## Adding a user to group
@@ -43,3 +44,7 @@ Assume that there are 3 members in the group. `Alice`, `Bob`, and `Cartman`.
 1. Others will scan the QR Code and get the key pair.
 1. http://blog.qr4.nl/page/QR-Code-Data-Capacity.aspx
 1. **TBD**: QR Code version, Size, Error recovery.
+
+## Block allocation 
+A download will be broken to (equal sized where possible) blocks. Each and every block is assigned a unique ID.
+Once all the blocks are downloaded they should me merged in a single destination where it can later be shared. 
