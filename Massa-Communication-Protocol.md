@@ -50,7 +50,7 @@ A download will be broken to (equal sized where possible) blocks. Each and every
 Once all the blocks are downloaded they should me merged in a single destination where it can later be shared.
 
 ## Consensus
-There is a need for Massa distributed agents to communicate progress of download to other agents. 
+There is a need for Massa distributed agents to communicate to allocate blocks. However download progress sharing should also be considered. Agents shouldn't download same block. If one agent becomes unavailable others should be able to download half-downloaded blocks. This should be done without wasting too much data as we are trying to preserve internet bandwidth.
 
 ### Algorithms
 * [PAXOS](http://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
