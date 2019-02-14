@@ -47,4 +47,11 @@ Assume that there are 3 members in the group. `Alice`, `Bob`, and `Cartman`.
 
 ## Block allocation 
 A download will be broken to (equal sized where possible) blocks. Each and every block is assigned a unique ID.
-Once all the blocks are downloaded they should me merged in a single destination where it can later be shared. 
+Once all the blocks are downloaded they should me merged in a single destination where it can later be shared.
+
+## Consensus
+There is a need for Massa distributed agents to communicate progress of download to other agents. 
+
+### Algorithms
+* [PAXOS](http://lamport.azurewebsites.net/pubs/paxos-simple.pdf)
+* [RAFT](https://raft.github.io/)
